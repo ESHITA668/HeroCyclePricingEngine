@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hero Cycle Pricing Engine</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hero Cycle Pricing Engine</h1>
+
+    <h3>Add Part</h3>
+
+    <input type="text" id="name" placeholder="Part Name">
+
+    <input type="text" id="category" placeholder="Category">
+
+    <input type="number" id="price" placeholder="Price">
+
+    <button onclick="addPart()">Add Part</button>
+
+    <hr>
+
+    <h3>Pricing Calculator</h3>
+
+    <input type="number" id="partId" placeholder="Enter Part ID">
+
+    <button onclick="calculatePrice()">Calculate Price</button>
+
+    <h3 id="priceResult"></h3>
+
+    <hr>
+
+    <h3>All Parts</h3>
+
+    <button onclick="loadParts()">Load Parts</button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>
