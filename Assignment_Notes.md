@@ -16,7 +16,8 @@
 - Each part belongs to one category.
 - Price values are positive.
 - Sales users only need basic CRUD operations.
-- Final price is calculated using tax and discount.
+- Final price is calculated by adding selected component prices.
+- Tax and discount can be added as future enhancements.
 - PostgreSQL stores all part information.
 
 ## 3. Solution Approach
@@ -34,31 +35,18 @@ START
 
 Load application
 
-IF user adds part
-    Save part to database
-ENDIF
+User selects required bicycle parts
 
-IF user requests all parts
-    Fetch all parts
-ENDIF
+FOR each selected part
+    Fetch part price from database
+    Add price to total
+END FOR
 
-IF user updates part
-    Update database
-ENDIF
+Display price breakdown
 
-IF user deletes part
-    Delete record
-ENDIF
-
-IF user calculates price
-    Fetch selected part
-    Apply tax
-    Apply discount
-    Display final price
-ENDIF
+Display final cycle price
 
 END
-
 ## 5. Challenges
 
 - Connecting frontend with backend.
